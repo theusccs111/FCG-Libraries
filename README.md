@@ -165,7 +165,7 @@ FCG-Games.Consumer (atualiza popularidade)
 
 1. **Clonar o repositório**
    ```bash
-   git clone https://github.com/seu-repo/FCG-Libraries.git
+   git clone https://github.com/theusccs111/FCG-Libraries.git
    cd FCG-Libraries
    ```
 
